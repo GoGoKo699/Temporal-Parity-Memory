@@ -1,0 +1,22 @@
+# Temporal Parity Memory
+
+> Determine the attempted-block cost of learning a temporal parity bias when a quantum tester can retain active memory for at most R independently drawn blocks.
+
+Each block consists of k weak signed Z rotations at supplied angle theta, with one rotation per slot. The two hypotheses eta = +1 and eta = -1 change only the k-slot parity bias, whose magnitude mu is fixed and positive. The theorem takes theta to zero at fixed odd k >= 3 and fixed error below one half. The bound is uniform in the integer cap R >= 1. It counts all attempted blocks and k slots per block, including inconclusive outcomes.
+
+The optimal hard-cap budget is of order 1 / [theta^(k+1) + min(R theta^(2k), theta^k)]. The fresh detector succeeds with probability 2q, where q is the upper tail above (k-1)/2 of Bin(k, sin^2(theta/2)). The coherent detector retains one logical qubit and accumulates the multiplier 1 - 2q - i eta mu g per block, with g = 2[cos(theta/2) sin(theta/2)]^k binom(k-1,(k-1)/2). The converse permits arbitrary allowed controls within an epoch and passive archives for a joint terminal measurement. Across resets, an archive cannot enter the next tester.
+
+## Science
+
+- [Model and theorem](science/model.md) — slot access, sign law, reset convention and resource statement.
+- [Attaining protocols](science/protocols.md) — conclusive fresh probes, repetition recovery, phase accumulation, gate counts and the even-length case.
+- [Converse](science/converse.md) — exact single-block trace distance, paired-history isometries, epoch fidelity, transcript composition and the unrestricted hybrid bound.
+- [Noisy retained memory](science/noisy-memory.md) — independent flagged full resets and boundary dephasing with one live qubit, at pure parity.
+- [Related work](references/RELATED_WORK.md) — the inherited parity-state measurement and repetition-code mechanism, plus model-level comparisons with nearby calibration and spectroscopy results.
+- [Bibliography](references/references.bib) — primary references and the educational reading.
+
+## Learning and verification
+
+- [Preskill bridge](learning/PRESKILL_BRIDGE.md) — source chapter, syndrome calculation for three slots and route to the resource bound.
+- [Learning milestones](learning/MILESTONES.md) — dependency-ordered reading and exercises.
+- [Finite verification](verification/README.md) — run instructions and the finite scope of the checks.

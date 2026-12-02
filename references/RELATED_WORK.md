@@ -1,0 +1,28 @@
+# Related work
+
+## Parity states and conclusive readout
+
+Bennett, Mor and Smolin encode a binary string into nonorthogonal product states, then ask a receiver to discriminate the two parity mixtures. Their complementary-string decomposition in §II, equations (18)–(20), gives the same two-dimensional states as the separate-probe experiment here, up to known basis phases. Their conclusive measurement in §V, equations (60)–(64), already gives the pure-parity success probability $`2q`$. In each pair, the success contribution is twice the smaller squared amplitude. The [fresh-probe circuit](../science/protocols.md#fresh-complementary-pair-measurement) realizes this measurement with repetition checks and an amplitude filter. The parity-state calculation supplies the fresh branch of the lifetime law. [Bennett, Mor and Smolin, *Physical Review A* 54, 2675–2684 (1996)](https://doi.org/10.1103/PhysRevA.54.2675) · [Full text](https://arxiv.org/pdf/quant-ph/9604040)
+
+## Logical coherence during error correction
+
+Huang, Doherty and Flammia derive repetition-code channels under coherent rotations. Section III computes the pair of logical actions for each syndrome and the logical rotation remaining after the syndrome average. That analysis supplies the code mechanism used in the [coherent readout](../science/protocols.md#coherent-phase-flip-repetition-code). Here the expectation of the product of the rotation signs determines the logical phase, making the residual rotation a discriminating signal. [Huang, Doherty and Flammia, *Physical Review A* 99, 022313 (2019)](https://doi.org/10.1103/PhysRevA.99.022313) · [Full text](https://arxiv.org/pdf/1805.08227)
+
+Morales-Hashemi, Smith and Cao analyze a stabilizer-memory calibration experiment in which every physical qubit shares one sign per cycle. The sign is either fixed over a run or redrawn independently per interval. Their §§IV.1–IV.3 and equations (20)–(24) establish syndrome blindness and a logical signal at the code-distance order. Their §§V.3–V.4 and equations (36)–(40) give a hybrid bound for the complete calibration output and a tradeoff under a cap on the delay before syndrome extraction. In their delayed-extraction experiment, a two-interval correlation gives a distinguishing signal at order $`\theta^2`$.
+
+The [query model](../science/model.md) here supplies one weak rotation per slot. The process hypothesis changes only the full $`k`$-slot sign moment. Every proper subset of slots has the same law. Blocks are independent under each hypothesis. The coherence budget $`R`$ limits how many such blocks the tester can connect with live quantum memory, even when it extracts a syndrome after every block. The [converse](../science/converse.md) establishes the reset law over arbitrary allowed within-epoch controls, with earlier quantum outputs available for a joint terminal measurement. [Morales-Hashemi, Smith and Cao, arXiv:2610.03545v1 (2026), §§IV–V and Appendices D, H and I](https://arxiv.org/html/2610.03545v1)
+
+## Higher-order noise and testing tools
+
+Norris, Paz-Silva and Viola use controlled qubit evolution to reconstruct higher-order noise spectra of non-Gaussian dephasing environments. Their measurement problem motivates using a qubit to expose correlations absent from the lower-order signal. Here the known block structure makes a single high-order coefficient accessible through an exact binary testing problem, which supports finite-attempt bounds on the cost of resetting the tester. [Norris, Paz-Silva and Viola, *Physical Review Letters* 116, 150503 (2016)](https://doi.org/10.1103/PhysRevLett.116.150503)
+
+The [converse](../science/converse.md) uses the Fuchs–van de Graaf inequalities to convert root fidelity to trace distance. The [learning route](../learning/PRESKILL_BRIDGE.md) uses Preskill’s March 2026 error-correction chapter for repetition checks, isometries and syndrome recovery. [Fuchs and van de Graaf, *IEEE Transactions on Information Theory* 45, 1216–1227 (1999)](https://doi.org/10.1109/18.761271) · [Preskill, *Quantum Information*, Chapter 7](https://www.preskill.caltech.edu/ph219/chap7_26_6A.pdf)
+
+## Related repositories
+
+- **Quantum-Parity-Correlated-Search** uses the same sign law. Its search experiment has a supplied parity law and an unknown marked index. Temporal-Parity-Memory makes the parity bias the unknown and charges the coherence needed to learn it. [Pinned model](https://github.com/GoGoKo699/Quantum-Parity-Correlated-Search/blob/2f496e9a2c93cc698aa90c1c571628ee98fd0c96/science/model.md)
+- **Coherent-Syndrome-Calibration** uses trusted bias pulses and syndrome records to learn an unknown static sign pattern. The ideal checks in the present odd-length repetition circuit label complementary histories with hypothesis-independent probabilities. The sign survives in the phase within each pair. [Pinned repository](https://github.com/GoGoKo699/Coherent-Syndrome-Calibration/tree/851fa857d6655d0f87fa5383bca511705d231ec6)
+- **Quantum-Temporal-Readout** uses parity contrast in destructive digital reports to estimate a source Pauli observable. Its lower-order records are also blind to the quantity of interest. [Pinned repository](https://github.com/GoGoKo699/Quantum-Temporal-Readout/tree/63defe1d2669fafd7a30588af34c9219beef74b3)
+- **Quantum-Collision-Memory-Readout** uses partial-SWAP interactions and selective report records to estimate a hidden bath channel. The temporal parity source draws classical sign blocks independently and the experiment charges the memory retained by the laboratory. [Pinned repository](https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout/tree/960dc14e9963d6eda8665358ebe3648c584e96a6)
+
+[Bibliography](references.bib)
