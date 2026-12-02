@@ -1,18 +1,18 @@
 # Converse for a hard memory lifetime
 
-Fix an odd block length $`k=2r+1\geq 3`$, an angle $`0<\theta<\pi/2`$, and a parity contrast $`0<\mu\leq 1`$. The same hidden hypothesis $`\eta\in\{+1,-1\}`$ applies to all blocks. A block has signs $`s=(s_1,\ldots,s_k)`$ drawn from
+Fix an odd block length $`k=2r+1\geq 3`$, an angle $`0\lt \theta\lt \pi/2`$, and a parity contrast $`0\lt \mu\leq 1`$. The same hidden hypothesis $`\eta\in\{+1,-1\}`$ applies to all blocks. A block has signs $`s=(s_1,\ldots,s_k)`$ drawn from
 
 ```math
 p_\eta(s)=2^{-k}\left(1+\eta\mu\prod_{j=1}^k s_j\right).
 ```
 
-The signs are drawn independently from block to block conditional on $`\eta`$. Every strict marginal of the within-block signs is uniform under both hypotheses. Slot $`j`$ applies $`U_{s_j}=\exp(-i s_j\theta Z/2)`$ to one probe qubit. The tester knows $`k,\theta,\mu`$ and may route probes and use arbitrary noiseless operations, ancillas, and feedback within an epoch. The decision budget is $`B`$ fully attempted blocks. Each epoch uses at most $`R`$ blocks, with its length selected before that epoch from the available classical transcript. At its end, the tester may store a classical outcome and a passive quantum output. The next epoch starts from a state prepared from its classical history, in product with all previous passive outputs conditional on that history. Passive outputs can participate in a joint final measurement. This reset convention fixes the interfaces used in the converse.
+The signs are drawn independently from block to block conditional on $`\eta`$. Every strict marginal of the within-block signs is uniform under both hypotheses. Slot $`j`$ applies $`U_{s_j}=\exp(-i s_j\theta Z/2)`$ to one probe qubit. The tester knows $`k,\theta,\mu`$ and may route probes and use arbitrary noiseless operations, ancillas, and feedback within an epoch. One may pad a stopped experiment with dummy attempts and leave its decision unchanged. The decision budget is $`B`$ fully attempted blocks. Each epoch uses at most $`R`$ blocks, with its length selected before that epoch from the available classical transcript. At its end, the tester may store a classical outcome and a passive quantum output. The next epoch starts from a state prepared from its classical history, in product with all previous passive outputs conditional on that history. Passive outputs can participate in a joint final measurement. This reset convention fixes the interfaces used in the converse.
 
 Write $`c=\cos(\theta/2)`$, $`u=\sin(\theta/2)`$, and
 
 ```math
 a=|\sin\theta|^k,\qquad
-q=\Pr\{\operatorname{Bin}(k,u^2)>r\}
+q=\Pr\{\mathrm{Bin}(k,u^2)>r\}
   =\sum_{w=r+1}^k \binom{k}{w}c^{2(k-w)}u^{2w}.
 ```
 
@@ -72,7 +72,7 @@ The last equality uses $`2^{k-1}`$ pairs of product magnitude $`(cu)^k`$. When t
 Fix the classical history at an epoch boundary and consider $`t`$ consecutive blocks of that epoch. Purify the common starting state and compose the two block isometries with the tester's common controls. A block may act on the preceding laboratory register, with earlier environment flags carried passively. Let $`|\Psi_\eta^{(j)}\rangle`$ be the resulting normalized vectors after $`j`$ blocks and let $`d_j=\lVert\Psi_+^{(j)}-\Psi_-^{(j)}\rVert`$, with $`d_0=0`$. At any step,
 
 ```math
-\left|\operatorname{Re}\langle\Psi_+^{(j-1)},K\Psi_-^{(j-1)}\rangle\right|
+\left|\mathrm{Re}\langle\Psi_+^{(j-1)},K\Psi_-^{(j-1)}\rangle\right|
  \le a d_{j-1}.
 ```
 
@@ -102,11 +102,11 @@ w(h,b)=\sqrt{p_+(b\mid h)p_-(b\mid h)}\,
 
 A zero-probability branch has weight zero. When there is no passive archive, the conditional fidelity factor is one. Along a terminal transcript, the archives form a tensor product of the corresponding conditional states. Root fidelity is multiplicative on tensor products and additive over the common orthogonal classical sectors with the indicated probability weights. Thus the terminal root fidelity before the joint decision is the sum of the products of $`w(h,b)`$ along the terminal transcript tree. This description still applies if epoch lengths vary with the earlier outcomes.
 
-Set $`L=4\mu^2(q+Ra^2)`$. An epoch of length $`t\leq R`$ has $`\sum_b w(h,b)\geq 1-Lt`$. If $`LB<1`$, induction from the terminal nodes shows that the sum of weights in a subtree with $`m`$ blocks remaining is at least $`1-Lm`$. At its first node, $`t`$ is known from $`h`$, and the induction step is $`(1-Lt)(1-L(m-t))\geq 1-Lm`$. When $`LB\geq 1`$, the resulting lower bound on root fidelity is vacuous. In both cases the full output satisfies
+Set $`L=4\mu^2(q+Ra^2)`$. An epoch of length $`t\leq R`$ has $`\sum_b w(h,b)\geq 1-Lt`$. If $`LB\lt 1`$, induction from the terminal nodes shows that the sum of weights in a subtree with $`m`$ blocks remaining is at least $`1-Lm`$. At its first node, $`t`$ is known from $`h`$, and the induction step is $`(1-Lt)(1-L(m-t))\geq 1-Lm`$. When $`LB\geq 1`$, the resulting lower bound on root fidelity is vacuous. In both cases the full output satisfies
 
 ```math
 F_{\rm final}\geq \max(0,1-LB),\qquad
-D_{\rm final}\leq\min\!left\{1,\,B\mu a,\,\sqrt{8\mu^2B(q+Ra^2)}\right\},
+D_{\rm final}\leq\min\!\left\{1,\,B\mu a,\,\sqrt{8\mu^2B(q+Ra^2)}\right\},
 ```
 
 where the fidelity bound on trace distance uses the [Fuchs–van de Graaf inequalities](https://doi.org/10.1109/18.761271). An arbitrary joint final measurement on all archives is already included in this bound.

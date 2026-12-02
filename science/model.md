@@ -10,7 +10,7 @@ The unknown label is $`\eta\in\{-1,+1\}`$ and stays fixed across the experiment.
 p_\eta(s)=2^{-k}\left(1+\eta\mu\prod_{j=1}^k s_j\right).
 ```
 
-The block boundaries, $`k`$, the angle $`0<\theta<\pi/2`$, and the correlation strength $`0<\mu\le1`$ are supplied. Slot $`j`$ applies $`U_{s_j}=\exp(-is_j\theta Z/2)`$ to a qubit selected by the tester. The interface supplies one call per slot. The tester can introduce noiseless ancillas, use arbitrary controls and readout between slots, and route successive slots to different carriers. The source gives no sign flags, extra calls, controlled or inverse versions of the unknown rotation, or access to the latent sign register.
+The block boundaries, $`k`$, the angle $`0\lt \theta\lt \pi/2`$, and the correlation strength $`0\lt \mu\le1`$ are supplied. Slot $`j`$ applies $`U_{s_j}=\exp(-is_j\theta Z/2)`$ to a qubit selected by the tester. The interface supplies one call per slot. The tester can introduce noiseless ancillas, use arbitrary controls and readout between slots, and route successive slots to different carriers. The source gives no sign flags, extra calls, controlled or inverse versions of the unknown rotation, or access to the latent sign register.
 
 Summing the probability law over any omitted sign removes the parity term. Thus every proper subset has the uniform distribution under both labels. A causal tester that never accesses all $`k`$ queries of a block is also blind to the label. Up to the penultimate accessed slot, the next sign conditioned on the earlier accessed signs is fair. Induction then gives identical accessible records under both labels. The first distinguishable moment is the full product, with mean $`\eta\mu`$.
 
