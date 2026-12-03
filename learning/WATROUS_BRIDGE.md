@@ -11,7 +11,7 @@ John Watrous, *The Theory of Quantum Information* (Cambridge University Press, 2
 
 ## Track a single block
 
-For the [endpoint family](../science/endpoint-erasure.md), the sign average leaves the known product baseline and a term proportional to $`bY^{\otimes k}`$. The sign bias $`b`$ is estimated at zero, with the supplied angle $`\theta`$ fixed. Use $`\Phi(A)=\operatorname{Tr}_{2,\ldots,k}(UAU^\dagger)`$ for a specified encoding $`U`$. The adjoint takes an endpoint effect $`E`$ to $`U^\dagger(E\otimes I)U`$. Its overlap with the product baseline gives the click probability $`p_0`$. Its overlap with the parity derivative gives the slope $`d`$.
+For the [endpoint family](../science/endpoint-erasure.md), the sign average leaves the known product baseline and a term proportional to $`bY^{\otimes k}`$. The sign bias $`b`$ is estimated at zero, with the supplied angle $`\theta`$ fixed. Use $`\Phi(A)=\mathrm{Tr}_{2,\ldots,k}(UAU^\dagger)`$ for a specified encoding $`U`$. The adjoint takes an endpoint effect $`E`$ to $`U^\dagger(E\otimes I)U`$. Its overlap with the product baseline gives the click probability $`p_0`$. Its overlap with the parity derivative gives the slope $`d`$.
 
 A binary readout gives probabilities $`p_0+bd`$ and $`1-p_0-bd`$. Square each derivative and divide by its probability at $`b=0`$ to obtain $`d^2/[p_0(1-p_0)]`$. The inverse factor depends on how often the outcome appears across all attempted blocks. For three sites, follow the final pair projection in the [endpoint circuit](https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/main/science/04-weak-parity-endpoint.md) to see explicitly how a small baseline enhances the squared slope.
 
