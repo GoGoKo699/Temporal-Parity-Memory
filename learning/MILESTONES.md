@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones follow two phases. The 12 preliminaries connect signed rotations, syndrome measurements, and binary testing to the laboratory's memory interface. The 18 research milestones use those tools to build the two protocols, prove the converse, and interpret the time for which coherence must persist. The [Preskill bridge](PRESKILL_BRIDGE.md) links the educational anchor to the project's notation and includes a worked three-slot calculation.
+The 30 milestones follow two phases. The 12 preliminaries connect signed rotations, syndrome measurements, and binary testing to the laboratory's memory interface. The 18 research milestones use those tools to build the two protocols, prove the converse, and interpret the time for which coherence must persist. The [Preskill bridge](PRESKILL_BRIDGE.md) connects the repetition-code material to the project's notation and includes a worked three-slot calculation. The [Watrous bridge](WATROUS_BRIDGE.md) covers channels and terminal measurements in the fresh-probe endpoint problem.
 
 ## Phase I · Background and preliminaries
 
@@ -170,11 +170,11 @@ The 30 milestones follow two phases. The 12 preliminaries connect signed rotatio
 
 **Central question.** How can an unbalanced pair become a reliable sign readout?
 
-**Understanding target.** Attenuate the larger amplitude to give two equal magnitudes and measure the relative phase. Relate the conclusive probability to twice the smaller squared magnitude and sum over all pair labels. Interpret the conclusion as a noisy sign when the parity bias is imperfect.
+**Understanding target.** Attenuate the larger amplitude to give two equal magnitudes and measure the relative phase. Relate the conclusive probability to twice the smaller squared magnitude and sum over all pair labels. Interpret the conclusion as a noisy sign when the parity bias is imperfect. Compare the full-attempt information of the filter with the two phase outcomes on each pair in the full-probe Fisher measurement.
 
 **Prerequisites and connection.** M11 and M16 give the statistical cost and the branch. The full acceptance probability prices the fresh detector.
 
-**Sources.** [Complementary-pair filter](../science/protocols.md).
+**Sources.** [Complementary-pair filter](../science/protocols.md) and [full-probe Fisher information](../science/endpoint-erasure.md#full-probe-benchmark).
 
 ### M18 Read the binomial tail in the fresh cost
 
@@ -292,9 +292,9 @@ The 30 milestones follow two phases. The 12 preliminaries connect signed rotatio
 
 **Understanding target.** Relate the complementary probe states to prior parity-state discrimination and the syndrome mechanism to prior coherent-error analyses. Explain how direct finite simulation checks the formulas and what the proof supplies for arbitrary controls and unbounded experiment sizes.
 
-**Prerequisites and connection.** M17, M20, and M23–M28 supply the constructions, bound and scope. This milestone fixes the provenance and strength of the complete result.
+**Prerequisites and connection.** M17, M20, and M23–M28 supply the constructions, bound and scope. This milestone fixes the provenance and strength of the complete result. In the endpoint example, compare the light-cone condition with what a minimum-depth circuit can preserve in Fisher information.
 
-**Sources.** [Related work](../references/RELATED_WORK.md) and [finite verification](../verification/README.md).
+**Sources.** [Related work](../references/RELATED_WORK.md), [finite verification](../verification/README.md) and [endpoint comparison](../science/endpoint-erasure.md#endpoint-readout).
 
 ### M30 Reconstruct the operational result
 
