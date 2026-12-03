@@ -37,6 +37,10 @@ with the saturated value at $`p=0`$.
 
 Each coherent block uses $`k-1`$ fresh data qubits and $`O(k)`$ trusted gates. Only the decoded qubit persists. The model assumes independent blocks with known boundaries, a supplied small angle, a parity bias bounded away from zero, and ideal controls within each block. For even block length, fresh probes already reach the coherent query exponent.
 
+## Parity readout after endpoint erasure
+
+The sister project [Quantum-Parity-Under-Erasure](https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure) studies terminal loss after shallow processing. Our [joint endpoint calculation](science/endpoint-erasure.md) sends the fresh-probe parity mixture through that geometry with one known endpoint surviving. A fixed two-layer circuit on three sites gives $`\sin^4\theta/4`$ Fisher information per attempted block, matching the unrestricted angle exponent. On five sites the best four-layer endpoint information has order $`\theta^8`$, versus $`\theta^{10}`$ for Clifford circuits and $`\theta^6`$ for unrestricted fresh-probe readout. [Endpoint circuits and depth bound](https://github.com/GoGoKo699/Quantum-Parity-Under-Erasure/blob/main/science/04-weak-parity-endpoint.md)
+
 ## Read and reproduce
 
 | Question | Route |
@@ -46,6 +50,7 @@ Each coherent block uses $`k-1`$ fresh data qubits and $`O(k)`$ trusted gates. O
 | How do the fresh and coherent circuits attain it? | [Protocols](science/protocols.md) |
 | What changes with random resets or dephasing? | [Noisy memory](science/noisy-memory.md) |
 | Which results come from earlier work? | [Related work](references/RELATED_WORK.md) |
+| How do channels and measurements describe the endpoint experiment? | [Watrous bridge](learning/WATROUS_BRIDGE.md) |
 | How does the repetition code connect to this experiment? | [Preskill bridge](learning/PRESKILL_BRIDGE.md) and [30 milestones](learning/MILESTONES.md) |
 
 Run the [finite checks](verification/README.md) with Python and NumPy.

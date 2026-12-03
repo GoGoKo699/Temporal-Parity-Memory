@@ -12,11 +12,13 @@ The optimal hard-cap budget is of order 1 / [theta^(k+1) + min(R theta^(2k), the
 - [Attaining protocols](science/protocols.md) — conclusive fresh probes, repetition recovery, phase accumulation, gate counts and the even-length case.
 - [Converse](science/converse.md) — exact single-block trace distance, paired-history isometries, epoch fidelity, transcript composition and the unrestricted hybrid bound.
 - [Noisy retained memory](science/noisy-memory.md) — independent flagged full resets and boundary dephasing with one live qubit, at pure parity.
+- [Fresh-probe endpoint erasure](science/endpoint-erasure.md) — complementary-history Fisher information, nearest-neighbor depth, and matched Clifford and unrestricted readout.
 - [Related work](references/RELATED_WORK.md) — the inherited parity-state measurement and repetition-code mechanism, plus model-level comparisons with nearby calibration and spectroscopy results.
 - [Bibliography](references/references.bib) — primary references and the educational reading.
 
 ## Learning and verification
 
 - [Preskill bridge](learning/PRESKILL_BRIDGE.md) — source chapter, syndrome calculation for three slots and route to the resource bound.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) — terminal channels, readout probabilities, and local information per attempted block.
 - [Learning milestones](learning/MILESTONES.md) — dependency-ordered reading and exercises.
 - [Finite verification](verification/README.md) — run instructions and the finite scope of the checks.
